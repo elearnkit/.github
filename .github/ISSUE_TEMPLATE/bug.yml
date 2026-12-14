@@ -1,0 +1,34 @@
+name: Bug report
+description: Report a reproducible problem with a library or its documentation.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        [Report security issues privately](https://github.com/elearnkit/.github/blob/main/SECURITY.md).
+        Omit credentials, learner data, and private course content.
+  - type: textarea
+    id: environment
+    attributes:
+      label: Version and environment
+      description: Include the library version, runtime or browser, and course standard or edition if relevant.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: How can we reproduce the problem?
+      description: Include a minimal example or documentation link where possible.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: What happened instead?
+    validations:
+      required: true
